@@ -1,0 +1,8 @@
+# path
+train: /content/drive/MyDrive/final/train  # train images (relative to 'path') 128 images
+val: /content/drive/MyDrive/final/test  # val images (relative to 'path') 128 images
+test: /content/drive/MyDrive/final/test
+
+nc : 1
+
+names : ['crimp pump']
